@@ -1,0 +1,39 @@
+/* Tailwind CSS directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles inspired by Spotify */
+@layer base {
+  body {
+    @apply bg-spotify-darkgray text-spotify-white;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  /* Spotify-style button */
+  .btn-spotify {
+    @apply bg-spotify-green hover:bg-spotify-lightgreen text-white font-bold py-3 px-8 rounded-full transition-all duration-200 transform hover:scale-105;
+  }
+  
+  /* Spotify-style input */
+  .input-spotify {
+    @apply bg-spotify-lightgray border border-spotify-lightgray text-white rounded px-4 py-3 w-full focus:outline-none focus:border-spotify-green transition-colors;
+  }
+  
+  /* Spotify-style card */
+  .card-spotify {
+    @apply bg-spotify-gray rounded-lg p-6 hover:bg-spotify-lightgray transition-colors;
+  }
+  
+  /* Sidebar link */
+  .sidebar-link {
+    @apply flex items-center gap-3 px-4 py-3 rounded-md text-spotify-offwhite hover:text-white transition-colors;
+  }
+  
+  .sidebar-link.active {
+    @apply bg-spotify-lightgray text-white;
+  }
+}
